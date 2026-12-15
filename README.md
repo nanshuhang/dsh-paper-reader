@@ -35,10 +35,12 @@ dsh plugin --profile <profile> add file:/absolute/path/to/dsh-paper-reader
 
 The repository includes a generated `client.js`, so a local-directory install works without a build step.
 
-### From npm
+### From a release archive
+
+Download `dsh-paper-reader-0.1.0.tgz` from the GitHub Release and install it by path:
 
 ```bash
-dsh plugin --profile <profile> add dsh-paper-reader
+dsh plugin --profile <profile> add /absolute/path/to/dsh-paper-reader-0.1.0.tgz
 ```
 
 ### From Git

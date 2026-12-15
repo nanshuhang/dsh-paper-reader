@@ -35,10 +35,12 @@ dsh plugin --profile <profile> add file:/absolute/path/to/dsh-paper-reader
 
 仓库包含已生成的 `client.js`，本地安装无需先构建。
 
-### 从 npm 安装
+### 从 Release 压缩包安装
+
+从 GitHub Release 下载 `dsh-paper-reader-0.1.0.tgz`，然后按路径安装：
 
 ```bash
-dsh plugin --profile <profile> add dsh-paper-reader
+dsh plugin --profile <profile> add /absolute/path/to/dsh-paper-reader-0.1.0.tgz
 ```
 
 ### 从 Git 安装
