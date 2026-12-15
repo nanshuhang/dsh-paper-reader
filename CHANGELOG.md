@@ -16,3 +16,8 @@ All notable changes to this project are documented here.
 - Persistent per-session provenance chip and reader card with Locate and Copy actions.
 - English and Chinese interface, Plugin Manager metadata, detail preview, and documentation.
 - Independent build, automated checks, unit tests, and GitHub Actions CI.
+
+### Fixed
+
+- Release workflow uses portable Node verification scripts on every runner.
+- Build dependencies updated to remove known npm audit findings.

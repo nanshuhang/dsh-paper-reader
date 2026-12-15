@@ -18,12 +18,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Verify tag matches package version
-        shell: node
-        run: |
-          const fs = require('node:fs');
-          const pkg = JSON.parse(fs.readFileSync('package.json', 'utf8'));
-          const tag = process.env.GITHUB_REF_NAME;
-          if (tag !== `v${pkg.version}`) throw new Error(`Tag ${tag} does not match package version ${pkg.version}`);
+        run: node scripts/verify-tag.mjs
       - run: npm run build
       - run: npm test
       - run: npm run check
