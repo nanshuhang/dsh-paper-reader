@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Paper Reader",
+    "description": "Open the right Sidebar, choose Paper Reader from the Guide, and upload a PDF. Read the original layout, select text to highlight or add a note, or insert a language-matched question into the current conversation. Papers and annotations stay in this browser.",
+    "detail": "docs/DETAIL.md"
+  }
+}

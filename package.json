@@ -1,0 +1,74 @@
+{
+  "name": "dsh-paper-reader",
+  "version": "0.1.0",
+  "description": "A native DeepSeek Harness right-sidebar PDF paper reader with faithful rendering, highlights, notes, outlines, and conversation handoff.",
+  "license": "MIT",
+  "author": "nanshuhang",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nanshuhang/dsh-paper-reader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nanshuhang/dsh-paper-reader/issues"
+  },
+  "homepage": "https://github.com/nanshuhang/dsh-paper-reader#readme",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "pdf-reader",
+    "paper-reader",
+    "annotations"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.2"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "16.0.1",
+    "fake-indexeddb": "6.2.4",
+    "pdfjs-dist": "4.10.38",
+    "react": "18.3.1",
+    "rollup": "4.52.5",
+    "sucrase": "3.35.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "licenses"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+src/generated/
+coverage/
+*.tgz
+pack.json
+*.zip
+.DS_Store
+Thumbs.db

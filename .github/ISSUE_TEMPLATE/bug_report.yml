@@ -1,0 +1,29 @@
+---
+name: Bug report
+about: Report a problem with DSH Paper Reader
+title: ''
+labels: bug
+assignees: ''
+---
+
+## DSH version
+
+<!-- DSH version and operating system -->
+
+## Steps to reproduce
+
+1.
+2.
+3.
+
+## Expected behavior
+
+<!-- What should happen? -->
+
+## Actual behavior
+
+<!-- What happened instead? -->
+
+## Logs or screenshots
+
+<!-- Do not include private PDF content or credentials. -->
