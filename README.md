@@ -21,7 +21,7 @@ A native **DeepSeek Harness** right-sidebar paper reader. It renders the origina
 
 ## Requirements
 
-- DeepSeek Harness `0.3.0-rc.2` or a compatible `0.3.x` release.
+- DeepSeek Harness `0.3.0-rc.2` / `0.3.x` or `0.4.0-rc.1` / `0.4.x`.
 - A browser with IndexedDB, Web Worker, Canvas, and Clipboard API support.
 - Node.js 20+ only if you want to build or test the plugin.
 

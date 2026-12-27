@@ -30,7 +30,7 @@ check(manifest.name === 'dsh-paper-reader', 'Package name must be dsh-paper-read
 check(/^\d+\.\d+\.\d+$/u.test(manifest.version), 'Version must be semantic')
 check(manifest.private !== true, 'Public package must not be private')
 check(manifest.license === 'MIT', 'License must be MIT')
-check(manifest.engines?.dsh === '^0.3.0-rc.2', 'Declare the verified DSH version range')
+check(manifest.engines?.dsh === '^0.3.0-rc.2 || ^0.4.0-rc.1', 'Declare the verified DSH version range')
 check(fs.existsSync(path.join(ROOT, 'package-lock.json')), 'package-lock.json is required')
 
 for (const entry of manifest.files) checkFileEntry(entry)

@@ -21,7 +21,7 @@
 
 ## 环境要求
 
-- DeepSeek Harness `0.3.0-rc.2` 或兼容的 `0.3.x` 版本。
+- DeepSeek Harness `0.3.0-rc.2` / `0.3.x` 或 `0.4.0-rc.1` / `0.4.x`。
 - 支持 IndexedDB、Web Worker、Canvas 和 Clipboard API 的浏览器。
 - 仅在需要构建或测试时要求 Node.js 20+。
 

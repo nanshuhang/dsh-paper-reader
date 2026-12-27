@@ -1,4 +1,4 @@
-/*! dsh-paper-reader 0.1.0 — generated; do not edit. Bundled PDF.js 4.10.38 is Apache-2.0 licensed; see THIRD_PARTY_NOTICES.md and licenses/. */
+/*! dsh-paper-reader 0.1.1 — generated; do not edit. Bundled PDF.js 4.10.38 is Apache-2.0 licensed; see THIRD_PARTY_NOTICES.md and licenses/. */
 window.__ModuleLoader__.load({
   id: 'dsh-paper-reader',
   factory(require) {

@@ -1,6 +1,6 @@
 {
   "name": "dsh-paper-reader",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A native DeepSeek Harness right-sidebar PDF paper reader with faithful rendering, highlights, notes, outlines, and conversation handoff.",
   "license": "MIT",
   "author": "nanshuhang",
@@ -22,7 +22,7 @@
   ],
   "engines": {
     "node": ">=20",
-    "dsh": "^0.3.0-rc.2"
+    "dsh": "^0.3.0-rc.2 || ^0.4.0-rc.1"
   },
   "scripts": {
     "build": "node scripts/build.mjs",

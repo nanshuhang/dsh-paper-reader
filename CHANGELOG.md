@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here.
 
+## [0.1.1] - 2026-12-27
+
+### Fixed
+
+- Declare compatibility with DeepSeek Harness `0.4.x` so the bundle is not skipped after an upgrade.
+
 ## [0.1.0] - 2026-12-15
 
 ### Added
