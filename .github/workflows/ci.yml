@@ -27,7 +27,7 @@ jobs:
       - run: npm pack --dry-run --json --loglevel=silent > pack.json
       - name: Verify package file list
         run: node scripts/verify-pack.mjs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: pack-${{ matrix.os }}-node${{ matrix.node }}
           path: pack.json
